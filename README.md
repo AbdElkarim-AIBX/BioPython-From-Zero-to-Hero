@@ -1,4 +1,5 @@
 # BioPython-From-Zero-to-Hero
+educational project for learning bioinformatics step-by-step explanations, and biological applications.
 <p align="center">
   <img src="Document/kinase_msa_plot .png" alt="Multiple sequence alignment of 15 protein kinase domains (residues 100-200) with per-column consensus" width="800">
 </p>
@@ -54,27 +55,6 @@ Everything is grounded in **real public data** rather than toy strings:
 - a panel of **15 protein kinases** downloaded from **UniProt** (EGFR and its orthologues, the ErbB
   family, and drug targets such as ABL1, SRC, BRAF, CDK2, MET, ALK, BTK and VEGFR2);
 - a pre-computed **multiple sequence alignment** of the kinase panel, read with `Bio.AlignIO`.
-
-A typical lesson looks like this â€” the biology is stated, the code follows, and the output is
-something you can interpret:
-
-```python
-from Bio import SeqIO
-from Bio.SeqUtils import gc_fraction
-
-# EGFR mRNA downloaded from NCBI in Lesson 1
-rec = SeqIO.read("NM_005228.fasta", "fasta")
-print(len(rec.seq), "nt", round(gc_fraction(rec.seq), 3))
-# 9905 nt 0.478
-
-# translate the annotated coding sequence (positions 261-3894)
-protein = rec.seq[261:3894].translate(to_stop=True)
-print(len(protein), "aa")
-# 1210 aa
-```
-
-The project currently runs **from Python fundamentals up to multiple sequence alignment**; see
-[Project Status](#project-status) for exactly what is and is not available yet.
 
 ## Learning Objectives
 
