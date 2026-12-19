@@ -30,15 +30,10 @@ educational project for learning bioinformatics step-by-step explanations, and b
 1. [Project Overview](#project-overview)
 2. [Learning Objectives](#learning-objectives)
 3. [Topics Covered](#topics-covered)
-4. [Repository Structure](#repository-structure)
-5. [Learning Path and Notebook Roadmap](#learning-path-and-notebook-roadmap)
-6. [Technologies and Tools](#technologies-and-tools)
-7. [Installation and Setup](#installation-and-setup)
-8. [How to Use the Notebooks](#how-to-use-the-notebooks)
-9. [Target Audience](#target-audience)
-10. [Project Status](#project-status)
-11. [Future Improvements](#future-improvements)
-12. [Author and Contact](#author-and-contact)
+4. [Technologies and Tools](#technologies-and-tools)
+5. [Target Audience](#target-audience)
+6. [Future Improvements](#future-improvements)
+7. [Author and Contact](#author-and-contact)
 
 <hr>
 
