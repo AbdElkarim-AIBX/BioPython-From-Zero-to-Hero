@@ -1,5 +1,4 @@
 # BioPython-From-Zero-to-Hero
-A hands-on educational project for learning bioinformatics with Python and Biopython through practical Jupyter Notebooks, step-by-step explanations, and biological applications.
 <p align="center">
   <img src="Document/kinase_msa_plot .png" alt="Multiple sequence alignment of 15 protein kinase domains (residues 100-200) with per-column consensus" width="800">
 </p>
