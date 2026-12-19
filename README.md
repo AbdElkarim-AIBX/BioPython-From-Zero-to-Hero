@@ -99,7 +99,7 @@ By working through the notebooks in order, you will be able to:
 | 1 | [`BioPython/Practical_Biopython_Course_1_.ipynb`](BioPython/Practical_Biopython_Course_1_.ipynb) | `Seq` / `SeqIO`, NCBI retrieval, GC content, translation, ORFs, codon usage | [Watch the Video Explanation](https://youtu.be/d-MbJz-fSw0) |
 | 2 | [`BioPython/Practical_Biopython_Course_2_.ipynb`](BioPython/Practical_Biopython_Course_2_.ipynb) | GenBank features, CDS extraction, exons, mutation mapping, feature map | [Watch the Video Explanation](https://youtu.be/-lhLVbk42Tg) |
 | 3 | [`BioPython/Practical_Biopython_Course_3_.ipynb`](BioPython/Practical_Biopython_Course_3_.ipynb) | Global and local pairwise alignment, identity matrix, multiple sequence alignment (current end point) | [Watch the Video Explanation](https://youtu.be/C4XXtO-gqXk) |
-| 4 | [`Practical Exercsis/BioPython_Tasks.ipynb`](Practical%20Exercsis/BioPython_Tasks.ipynb) | 11 exercises on Lessons 1-3 | Available â€” no solutions yet |
+| 4 | [`Practical Exercsis/BioPython_Tasks.ipynb`](Practical%20Exercsis/BioPython_Tasks.ipynb) | 11 exercises on Lessons 1-3 |  Available problem statement only |
 | 5| [`Practical Exercsis/DNA_Mutation_Analysis_.ipynb`](Practical%20Exercsis/DNA_Mutation_Analysis_.ipynb) | Compare a reference sequence with 5 samples and report the mutations | Available problem statement only |
 
 ## Technologies and Tools
